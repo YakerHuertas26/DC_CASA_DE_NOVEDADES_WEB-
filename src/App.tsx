@@ -3,7 +3,7 @@
 function App() {
 
   return (
-    <div className="bg-amber-200">
+    <div className="bg-amber-200 font-poppins">
       dc casa 
     </div>
   )
